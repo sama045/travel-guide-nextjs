@@ -17,7 +17,7 @@
 # 📁 Project Structure
 
 ```
-siam-journey/
+travel-guide-nextjs/
 │
 ├── app/
 │   ├── favicon.ico
@@ -110,13 +110,13 @@ siam-journey/
 Clone Repository
 
 ```bash
-git clone https://github.com/your-username/nova-digital.git
+git clone https://github.com/your-username/travel-guide-nextjs.git
 ```
 
 เข้าโฟลเดอร์โปรเจกต์
 
 ```bash
-cd nova-digital
+cd travel-guide-nextjs
 ```
 
 ติดตั้ง Dependencies
